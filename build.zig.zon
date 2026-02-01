@@ -1,0 +1,15 @@
+.{
+    .name = .hyprland_zig,
+    .version = "0.0.0",
+    .fingerprint = 0xa1d0454164707d56,
+    .minimum_zig_version = "0.15.1",
+    .dependencies = .{},
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "src",
+        "examples",
+        "README.md",
+        "LICENSE",
+    },
+}
